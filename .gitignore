@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Dataset (way too big for repo)
+VisDrone_Dataset/
+*.cache
+
+# Trained weights (>100MB, distribute via Drive)
+*.pt
+
+# Large videos (>100MB, in Drive folder instead)
+drive_upload/
+antlings_task4/outputs/*.mp4
+
+# Ultralytics auto-downloaded files
+yolo26*.pt
+yolo*.pt
+Arial.ttf
+
+# Training run-time artifacts not needed in repo
+runs/*/weights/*.pt
+runs/*/labels*.jpg

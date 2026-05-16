@@ -1,0 +1,99 @@
+{
+  "train": {
+    "n_images": 6471,
+    "empty_images": 0,
+    "class_counts": {
+      "pedestrian": 79334,
+      "people": 27058,
+      "bicycle": 10478,
+      "car": 144850,
+      "van": 24955,
+      "truck": 12875,
+      "tricycle": 4812,
+      "awning-tricycle": 3246,
+      "bus": 5926,
+      "motor": 29647
+    },
+    "size_buckets": {
+      "medium": 116611,
+      "small": 207591,
+      "large": 18979
+    },
+    "resolutions_top5": {
+      "1400x1050": 2497,
+      "1400x788": 1299,
+      "2000x1500": 772,
+      "1360x765": 743,
+      "1916x1078": 537
+    },
+    "objects_per_image": {
+      "median": 42,
+      "mean": 53.041885625965996,
+      "max": 902
+    }
+  },
+  "val": {
+    "n_images": 548,
+    "empty_images": 0,
+    "class_counts": {
+      "pedestrian": 8844,
+      "people": 5125,
+      "bicycle": 1287,
+      "car": 14064,
+      "van": 1975,
+      "truck": 750,
+      "tricycle": 1045,
+      "awning-tricycle": 532,
+      "bus": 251,
+      "motor": 4886
+    },
+    "size_buckets": {
+      "medium": 11105,
+      "small": 26586,
+      "large": 1068
+    },
+    "resolutions_top5": {
+      "1360x765": 408,
+      "960x540": 121,
+      "1920x1080": 19
+    },
+    "objects_per_image": {
+      "median": 65,
+      "mean": 70.72810218978103,
+      "max": 317
+    }
+  },
+  "test": {
+    "n_images": 1610,
+    "empty_images": 0,
+    "class_counts": {
+      "pedestrian": 21006,
+      "people": 6376,
+      "bicycle": 1302,
+      "car": 28074,
+      "van": 5771,
+      "truck": 2659,
+      "tricycle": 530,
+      "awning-tricycle": 599,
+      "bus": 2940,
+      "motor": 5845
+    },
+    "size_buckets": {
+      "medium": 21856,
+      "small": 50837,
+      "large": 2409
+    },
+    "resolutions_top5": {
+      "1400x788": 933,
+      "1400x1050": 274,
+      "1360x765": 167,
+      "1916x1078": 151,
+      "960x540": 49
+    },
+    "objects_per_image": {
+      "median": 36,
+      "mean": 46.6472049689441,
+      "max": 461
+    }
+  }
+}

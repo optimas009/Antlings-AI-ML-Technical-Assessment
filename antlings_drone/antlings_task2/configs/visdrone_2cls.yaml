@@ -1,0 +1,11 @@
+# VisDrone-DET, remapped to 2 classes (human + car) per the assessment brief.
+# Run scripts/prepare_dataset.py first to make sure labels/ contains the 2-class labels.
+
+path: D:/VisDrone_Dataset      # override with --data or edit this line if your path differs
+train: VisDrone2019-DET-train/images
+val:   VisDrone2019-DET-val/images
+test:  VisDrone2019-DET-test-dev/images
+
+names:
+  0: human
+  1: car

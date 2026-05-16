@@ -1,0 +1,37 @@
+{
+  "0000289_05601_d_0000839.jpg": {
+    "humans": 32,
+    "cars": 41,
+    "total_detections": 73,
+    "mean_conf_human": 0.593,
+    "mean_conf_car": 0.688
+  },
+  "0000316_01401_d_0000526.jpg": {
+    "humans": 15,
+    "cars": 9,
+    "total_detections": 24,
+    "mean_conf_human": 0.722,
+    "mean_conf_car": 0.787
+  },
+  "0000086_01084_d_0000003.jpg": {
+    "humans": 133,
+    "cars": 0,
+    "total_detections": 133,
+    "mean_conf_human": 0.607,
+    "mean_conf_car": null
+  },
+  "0000162_01058_d_0000001.jpg": {
+    "humans": 19,
+    "cars": 5,
+    "total_detections": 24,
+    "mean_conf_human": 0.492,
+    "mean_conf_car": 0.575
+  },
+  "0000359_03529_d_0000712.jpg": {
+    "humans": 6,
+    "cars": 5,
+    "total_detections": 11,
+    "mean_conf_human": 0.553,
+    "mean_conf_car": 0.807
+  }
+}
